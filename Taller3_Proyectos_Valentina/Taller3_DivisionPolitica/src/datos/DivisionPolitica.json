@@ -1,0 +1,51 @@
+
+[
+  {
+    "id": 1,
+    "nombre": "Colombia",
+    "continente": "América",
+    "tipoRegion": "República",
+    "codigoAlfa2": "CO",
+    "codigoAlfa3": "COL",
+    "regiones": [
+      {
+        "codigo": "ANT",
+        "nombre": "Antioquia",
+        "area": 63612,
+        "poblacion": 6000000,
+        "ciudades": [
+          {"codigo": "MED", "nombre": "Medellín", "capitalRegion": true, "capitalPais": false},
+          {"codigo": "RION", "nombre": "Rionegro", "capitalRegion": false, "capitalPais": false}
+        ]
+      },
+      {
+        "codigo": "CUN",
+        "nombre": "Cundinamarca",
+        "area": 22423,
+        "poblacion": 3000000,
+        "ciudades": [
+          {"codigo": "BOG", "nombre": "Bogotá", "capitalRegion": true, "capitalPais": true}
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "España",
+    "continente": "Europa",
+    "tipoRegion": "Reino",
+    "codigoAlfa2": "ES",
+    "codigoAlfa3": "ESP",
+    "regiones": [
+      {
+        "codigo": "MD",
+        "nombre": "Comunidad de Madrid",
+        "area": 8028,
+        "poblacion": 6660000,
+        "ciudades": [
+          {"codigo": "MAD", "nombre": "Madrid", "capitalRegion": true, "capitalPais": true}
+        ]
+      }
+    ]
+  }
+]

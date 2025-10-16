@@ -1,0 +1,7 @@
+
+Instrucciones rápidas - Taller3_DivisionPolitica
+1. Coloca los .jar de Jackson (jackson-core, jackson-annotations, jackson-databind)
+   y JLayer (jl1.0.1.jar) en la carpeta 'lib/'.
+2. En VS Code, añade la carpeta lib/ a Referenced Libraries.
+3. Ejecuta la clase app.FrmDivisionPolitica (o app.App).
+4. Si al reproducir himnos aparece error, reemplaza los archivos en src/himnos/ por MP3 reales.

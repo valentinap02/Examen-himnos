@@ -1,0 +1,20 @@
+
+[
+  {
+    "nombre": "Shakira",
+    "pais": "Colombia",
+    "generoMusical": "Pop",
+    "canciones": [
+      {"titulo": "Prueba Uno", "album":"Single", "anio":2020, "genero":"Pop"},
+      {"titulo": "Prueba Dos", "album":"Single", "anio":2021, "genero":"Pop"}
+    ]
+  },
+  {
+    "nombre": "Adele",
+    "pais": "Reino Unido",
+    "generoMusical": "Soul",
+    "canciones": [
+      {"titulo": "Hello Sample", "album":"25", "anio":2015, "genero":"Soul"}
+    ]
+  }
+]

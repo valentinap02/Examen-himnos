@@ -1,0 +1,6 @@
+
+Instrucciones rápidas - Taller3_Musica
+1. Coloca los .jar de Jackson y JLayer en la carpeta 'lib/'.
+2. Añade lib/ a Referenced Libraries en VS Code.
+3. Ejecuta la clase app.FrmMusica (o app.App).
+4. Reemplaza archivos en src/canciones/ por MP3 reales si es necesario.
